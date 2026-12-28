@@ -488,7 +488,11 @@ Desde la versión 0.13.0.
 
 **¿Prefieres verlo?** Aquí está el [video del simulador](https://youtu.be/xS50xuVkCek), de 2 minutos y medio.
 
-**La forma más rápida:** en el inicio, presiona **Simular un circuito**. Entras directo, sin crear un proyecto. Tu circuito queda guardado en tu computador, y con **Guardar como proyecto** lo conviertes en uno. Desde la versión 0.16.0; desde la 0.17.1, tu programa también se va con el proyecto, listo para la placa.
+**Sin instalar nada:** desde la versión 0.18.0 el simulador también está [en la web](https://curi6054.github.io/panelglint/), en el computador y en el celular. Puedes abrir proyectos, compartir tu circuito con un enlace y pasarlo a la app. Diseñar la pantalla y grabar la placa se hace en la app.
+
+<img src="imagenes/guia/web-celular.jpg" alt="El simulador en un celular" width="260">
+
+**La forma más rápida en la app:** en el inicio, presiona **Simular un circuito**. Entras directo, sin crear un proyecto. Tu circuito queda guardado en tu computador, y con **Guardar como proyecto** lo conviertes en uno. Desde la versión 0.16.0; desde la 0.17.1, tu programa también se va con el proyecto, listo para la placa.
 
 ![El botón Simular un circuito en el inicio](imagenes/guia/inicio.jpg)
 
@@ -502,7 +506,7 @@ Corre programas en MicroPython para ESP32 y Raspberry Pi Pico. Desde la versión
 
 ![Un programa de Arduino en la ESP32 del simulador](imagenes/guia/arduino-esp32.jpg)
 
-Incluye versiones propias de más de 60 bibliotecas: DHT, Servo, LCD I2C, OLED y TFT de Adafruit, NeoPixel, FastLED, Keypad, AccelStepper, BME280, MPU6050, RTClib, MFRC522, U8g2 y más. Si hay un error, te dice cuál es y en qué línea. Todavía no corre programas con tareas de FreeRTOS, sueño profundo o bibliotecas como SD: en esos casos te avisa. Que un programa funcione aquí no asegura que compile en la placa.
+Incluye versiones propias de más de 60 bibliotecas: DHT, Servo, LCD I2C, OLED y TFT de Adafruit, NeoPixel, FastLED, Keypad, AccelStepper, BME280, MPU6050, RTClib, MFRC522, U8g2, ArduinoJson, SD y más. Si hay un error, te dice cuál es y en qué línea. Todavía no corre programas con tareas de FreeRTOS o sueño profundo: en esos casos te avisa. Que un programa funcione aquí no asegura que compile en la placa.
 
 Si tu programa está en otro lenguaje, prueba el circuito con uno equivalente en MicroPython.
 
@@ -535,11 +539,48 @@ En la placa de verdad, tu diseño lo muestra el programa en C, C++ o Arduino que
 
 #### Placas y piezas
 
-Desde la versión 0.16.0 hay [71 placas y 157 piezas](CATALOGO.md). Escribe en el buscador lo que necesitas: «temperatura», «luz», «motor»… Las más usadas están primero. Si el simulador todavía no lee los datos de una pieza, su ficha lo dice.
+Desde la versión 0.16.0 hay 71 placas, y desde la 0.18.0, [257 piezas](CATALOGO.md). Escribe en el buscador lo que necesitas: «temperatura», «luz», «motor»… Las más usadas están primero. La ficha de cada pieza dice qué parte no se simula.
 
 ![Las piezas del simulador](imagenes/guia/catalogo-piezas.jpg)
 
-No simula Wi-Fi, Bluetooth, radios, sonido, cámara, microSD; en las pantallas sueltas en colores, tampoco el toque. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
+No simula la cámara ni el Bluetooth que trae la placa; en las pantallas sueltas en colores, tampoco el toque. Es una ayuda, no una garantía: revisa los cables antes de enchufar.
+
+#### Medir: multímetro y osciloscopio
+
+🧪 En prueba, desde la versión 0.18.0. Presiona **Medir**, elige el instrumento y toca los puntos del circuito.
+
+- **Multímetro:** voltaje, corriente, resistencia y continuidad.
+- **Osciloscopio:** la forma de la señal, su voltaje, su frecuencia y cuánto tiempo está encendida.
+
+![El osciloscopio midiendo un LED](imagenes/guia/osciloscopio.jpg)
+
+Las señales de PWM salen exactas. Las pausas de menos de un milisegundo duran algo más que en la placa.
+
+#### Wi-Fi e internet en el simulador
+
+🧪 En prueba, desde la versión 0.18.0. En la pestaña **Wi-Fi** hay una red simulada llamada `PanelGlint`, sin clave. Con ella pruebas mensajes MQTT, páginas de prueba, la hora y la página web que sirve tu placa. Nada sale de tu equipo.
+
+Para salir a internet de verdad, abre **Wi-Fi → Internet** y prende el interruptor:
+
+<img src="imagenes/guia/internet-de-verdad.jpg" alt="El interruptor de internet del simulador" width="420">
+
+- Viene apagado y se apaga solo al abrir otro proyecto, un enlace o un ejemplo.
+- Te muestra cada dirección que contactó el programa.
+- No puede entrar a los equipos de tu red de casa.
+- En la web, muchas páginas no dejan que otra página las lea. En la app eso no pasa.
+- En un servidor MQTT público cualquiera puede leer tus mensajes: no mandes claves ni datos personales.
+
+#### Piezas que conversan con tu programa
+
+🧪 En prueba, desde la versión 0.18.0. Haz clic en la pieza mientras simulas: ves lo que manda tu programa y le contestas.
+
+![Bluetooth HC-05 en el simulador](imagenes/guia/bluetooth.jpg)
+
+Sirve con GPS, lector de huellas, Bluetooth serie, radios nRF24 y LoRa, SIM800L, RS-485, CAN, microSD, sonido I2S e infrarrojo. Son simuladas: no usan el Bluetooth, el micrófono ni la ubicación de tu equipo, y no mandan mensajes a la red celular.
+
+#### Agregar bibliotecas al simulador
+
+🧪 En prueba, desde la versión 0.18.0. En **Programa**, presiona **Bibliotecas** y elige el .zip de la biblioteca, o sus archivos .py si usas MicroPython. No todas funcionan: si una necesita algo que falta, te dice qué y en qué línea. En tu placa de verdad se instala aparte.
 
 ### Protoboard y cables ordenados
 

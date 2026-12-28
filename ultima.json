@@ -1,12 +1,12 @@
 {
-  "version": "0.17.1",
-  "fecha": "2026-12-26",
-  "notas": "- «Guardar como proyecto» se lleva también tu programa. Lo que probaste en el simulador queda listo para mandarlo a la placa, en MicroPython, Arduino o Python. Antes aparecía el programa de ejemplo y había que copiarlo a mano.\n- En 3D, al soltar un control deslizante ya no se devuelve a cero.\n- En 3D, la tinta electrónica de 2,9\" muestra lo que dibuja tu programa.\n- En ventanas angostas, los botones de «Programa» pasan a otra línea en vez de quedar cortados.",
+  "version": "0.18.0",
+  "fecha": "2026-12-28",
+  "notas": "- 100 piezas nuevas en el simulador: ahora son 257, con su modelo 3D y su foto en 2D. Compuertas y chips lógicos, el 555, transistores, reguladores, fusibles, una fuente de laboratorio, parada de emergencia, válvula, actuador, la pantalla Nokia 5110 y sensores de color, gestos, gas, pH, pulso, presión y movimiento, con las bibliotecas de siempre.\n- Los condensadores y el 555 funcionan en el tiempo: se cargan, se descargan y hacen parpadear un LED sin programa.\n- GPS, huella, Bluetooth serie, radios nRF24 y LoRa, SIM800L, RS-485, CAN, microSD, sonido e infrarrojo ya conversan con tu programa. En la ficha de cada pieza ves lo que manda y le contestas. Son simulados: no usan nada de tu equipo.\n- Multímetro y osciloscopio, en «Medir»: voltaje, corriente, resistencia, continuidad y la señal de los pines.\n- Wi-Fi simulado: conexión, mensajes MQTT, páginas de prueba, la hora y la página web que sirve tu placa.\n- Internet de verdad, solo si lo prendes tú. El programa puede pedir páginas y usar servidores MQTT. Viene apagado, se apaga solo al abrir otro proyecto, te muestra a dónde se conectó y no deja entrar a tu red de casa. 🧪 Si un servidor no contesta, cuéntanos cuál.\n- Agrega bibliotecas de Arduino o MicroPython con su .zip, y ArduinoJson ya viene incluida. No todas funcionan: si a una le falta algo, te dice qué y en qué línea.\n- asyncio en MicroPython, y UDP y WiFi.onEvent en Arduino.\n- El simulador también está en la web, sin instalar nada y en el celular: https://curi6054.github.io/panelglint/. Lo que armes ahí lo abres en esta app.",
   "app": {
-    "archivo": "actualizaciones/PanelGlint_0.17.1.actualizacion.gz",
-    "bytes": 27558553,
-    "sha256": "bbc5ac356bd94ccf69ff6aaa5d95c7beb687eb7398355cb587b814e746f4538a",
-    "sha256_gz": "5969592405ea7badabedf3bd9c4c6eee1d9be5f1cbe3792137321bbdf409fc9c"
+    "archivo": "actualizaciones/PanelGlint_0.18.0.actualizacion.gz",
+    "bytes": 28190117,
+    "sha256": "86bc142a7154ba67e14339e39a75bf265093192063fd5eeb2b94517030c53f2b",
+    "sha256_gz": "3e6a073a535cfdc19cc8d411d1f9aa66e9907f97e694e4cb94c870be5fe98478"
   },
   "base": {
     "sha256": "632e5749a807481a6ab8c784701bae6d2d68e7c80d5c4da056cfff8d62eefb6e",
@@ -27,13 +27,13 @@
     {
       "archivo": "Guia.txt",
       "bytes": 9745,
-      "sha256": "b09baaa37406e6f079c1cdd76d6b98f3f13e9a60fc6f8018b9b9e25da195530c",
+      "sha256": "a27154e8efd2f6b8592fb44afbf2197e263a2b020ed3c2adb61a228c360cce1b",
       "nombre": "LEEME - PanelGlint.txt"
     },
     {
       "archivo": "CHANGELOG.md",
-      "bytes": 34797,
-      "sha256": "496da25c7b82fe205bfd84292536d79ba7e064e1489600dddfefe482a3aeba14",
+      "bytes": 36440,
+      "sha256": "b35dd0ef930caa05a90e5da622baf90ad9811ebe60a49b85cff5539878b7d50c",
       "nombre": "Historial de versiones.md"
     }
   ],

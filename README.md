@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://curi6054.github.io/panelglint/"><img src="imagenes/pagina/boton-web.png" alt="Probar el simulador en la web, gratis" height="46"></a>&nbsp;
   <a href="#descargar"><img src="imagenes/pagina/boton-descargar.png" alt="Descargar gratis" height="46"></a>&nbsp;
   <a href="GUIA.md"><img src="imagenes/pagina/boton-guia.png" alt="Guía paso a paso" height="46"></a>&nbsp;
   <a href="https://youtu.be/4xSwswV3ZC0"><img src="imagenes/pagina/boton-video.png" alt="Ver el video" height="46"></a>&nbsp;
@@ -27,6 +28,26 @@
 | <a href="GUIA.md#panel-en-el-pc-para-placas-sin-pantalla"><img src="imagenes/pagina/tarjeta-panel.webp" alt="¿Sin pantalla? Mira los datos de la placa en el computador y mándale órdenes por USB" width="100%"></a> | <a href="GUIA.md#2-conocer-el-programa"><img src="imagenes/pagina/tarjeta-placas.webp" alt="67 placas y pantallas: ESP32, Arduino, Raspberry Pi, Pico, STM32, Teensy y micro:bit" width="100%"></a> |
 | <a href="GUIA.md#9-cámara-esp32-cam"><img src="imagenes/pagina/tarjeta-camara.png" alt="Cámara por USB: video en directo, fotos y grabación con ESP32-CAM, Freenove WROVER, ESP-EYE y M5Stack Camera" width="100%"></a> | <a href="GUIA.md#8-ver-el-diseño-en-la-placa-en-vivo"><img src="imagenes/pagina/tarjeta-vivo.webp" alt="Cambios en vivo: edita en el PC y míralo al instante en una placa ESP32-P4 real" width="100%"></a> |
 
+### Nuevo en la 0.18.0: 100 piezas más, y el simulador en la web
+
+[![100 piezas nuevas, y el simulador también en la web](imagenes/pagina/novedad-018.webp)](https://curi6054.github.io/panelglint/)
+
+**[Ábrelo aquí](https://curi6054.github.io/panelglint/)**: funciona en el navegador y en el celular, sin instalar nada ni crear una cuenta. Arma tu circuito, escribe el programa, compártelo con un enlace o ábrelo después en la app. Para diseñar pantallas y grabar placas necesitas [descargar la app](#descargar).
+
+[![Las 100 piezas nuevas de la versión 0.18.0](imagenes/guia/piezas-nuevas-018.jpg)](CATALOGO.md#las-100-nuevas-de-la-0180)
+
+| La pantalla de los Nokia antiguos, en 3D | Un termómetro para hornos con su display |
+|---|---|
+| [![ESP32 con dos sensores y una pantalla Nokia 5110 encendida, en 3D](imagenes/guia/nokia-3d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) | [![Arduino UNO con una termocupla y un display de números en 180, en 3D](imagenes/guia/horno-3d.jpg)](GUIA.md#simulador-prueba-tu-circuito-sin-quemar-nada) |
+| **Mide con el osciloscopio y el multímetro** 🧪 | **Internet de verdad, si tú lo prendes** 🧪 |
+| [![Osciloscopio midiendo la señal de un LED](imagenes/guia/osciloscopio.jpg)](GUIA.md#medir-multímetro-y-osciloscopio) | [![El interruptor de internet del simulador](imagenes/guia/internet-de-verdad.jpg)](GUIA.md#wi-fi-e-internet-en-el-simulador) |
+
+**GPS, Bluetooth, radios, microSD, huella, celular GSM y sonido** ahora conversan con tu programa 🧪. En la ficha de cada pieza ves lo que manda y le contestas:
+
+[![Un módulo Bluetooth HC-05 conversando con el programa en el simulador](imagenes/guia/bluetooth.jpg)](GUIA.md#piezas-que-conversan-con-tu-programa)
+
+También puedes [agregar bibliotecas con su .zip](GUIA.md#agregar-bibliotecas-al-simulador) y usar condensadores y el chip 555, que ya funcionan en el tiempo.
+
 ### Las pantallas se encienden en el simulador 🧪
 
 | Tu diseño, funcionando en 3D | Y todas las demás pantallas |
@@ -35,13 +56,13 @@
 
 Presionas **Simular** y la pantalla de la placa muestra tu diseño, en 2D y en 3D. La tocas con el mouse, recibe los datos del programa y le manda los que cambias. Funciona en las 37 placas con pantalla, y **las 71 placas corren programas**, incluidas la micro:bit, la Raspberry Pi y la Arduino GIGA.
 
-### 71 placas y 157 piezas para simular, en 2D y 3D
+### 71 placas y 257 piezas para simular, en 2D y 3D
 
-[![Las 157 piezas del simulador de PanelGlint](imagenes/guia/catalogo-piezas.jpg)](CATALOGO.md)
+[![Las 257 piezas del simulador de PanelGlint](imagenes/guia/catalogo-piezas.jpg)](CATALOGO.md)
 
 [![Las 71 placas del simulador de PanelGlint](imagenes/guia/catalogo-placas.jpg)](CATALOGO.md#placas)
 
-Sensores, luces, pantallas en colores, motores, teclados, relés, baterías, chips y mucho más, cada uno con su propio modelo 3D. **139 piezas funcionan en la simulación**; las demás se conectan y la app te lo dice. [Mira la lista completa](CATALOGO.md).
+Sensores, luces, pantallas en colores, motores, teclados, relés, baterías, chips y mucho más, cada uno con su propio modelo 3D. **Las 257 participan en la simulación**, y la ficha de cada una dice qué parte no se imita. [Mira la lista completa](CATALOGO.md).
 
 ### Pruébalo antes de enchufar
 
@@ -85,7 +106,8 @@ También puedes [compartir un proyecto en un solo archivo](GUIA.md#compartir-un-
 | 🎨 **Diseñar** | 27 tipos de objetos para arrastrar, plantillas, temas y paletas, estilos listos, animaciones, íconos, tus imágenes y fuentes con tildes, y acciones sin escribir código. **Play** prueba la pantalla con LVGL real |
 | 💻 **Programar** | C, C++, Arduino y MicroPython con sus herramientas instaladas por la app. También PlatformIO, Rust y Go. Bibliotecas, fragmentos listos, monitor y gráfico en directo |
 | 🔌 **Conectar** | [Sensores y módulos](GUIA.md#sensores-y-módulos): eliges tus piezas y arma el programa. 9 modelos de LCD y 9 tamaños de OLED. Panel en el computador por cable o Wi-Fi 🧪 |
-| ⚡ **Simular** | Pantallas que se encienden, Arduino, MicroPython y Python en 2D y 3D, con [71 placas y 157 piezas](CATALOGO.md) 🧪, protoboard, cables que se ordenan solos y un revisor eléctrico que avisa antes de que algo se queme |
+| ⚡ **Simular** | Pantallas que se encienden, Arduino, MicroPython y Python en 2D y 3D, con [71 placas y 257 piezas](CATALOGO.md) 🧪, multímetro, osciloscopio, Wi-Fi, protoboard, cables que se ordenan solos y un revisor eléctrico que avisa antes de que algo se queme |
+| 📱 **Usarlo en cualquier parte** | [El simulador en la web](https://curi6054.github.io/panelglint/), también en el celular y sin instalar nada 🧪 |
 | 🎓 **Aprender** | Cinco lecciones, «¿Por qué no funciona?», lista de conexiones para imprimir y [qué es una ESP32](QUE_ES_UNA_ESP32.md), explicado desde cero |
 | 📷 **Cámara** | Video por USB o Wi-Fi, fotos, grabación, mejora de imagen y fotos en la microSD. Control de fluidez 🧪 |
 | 🌐 **Tableros** | [Tu panel en Node-RED](GUIA.md#tu-panel-en-node-red), con código para copiar 🧪 |
@@ -140,7 +162,7 @@ El instalador revisa que cada archivo llegue completo. Funciona en Windows 10 (1
 
 <br>
 
-En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versión nueva de aquí (unos 15 MB) y se reinicia sola; tus proyectos no se tocan.
+En **Ayuda → Buscar actualizaciones**. Desde la 0.7.2 la app descarga la versión nueva de aquí (unos 28 MB) y se reinicia sola; tus proyectos no se tocan.
 
 **¿Tienes una versión anterior a la 0.7.2?** Sigue la guía para [actualizar una versión antigua](ACTUALIZAR.md): es un solo archivo y no hace falta el instalador.
 

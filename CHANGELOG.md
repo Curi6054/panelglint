@@ -1,5 +1,16 @@
 # Historial de versiones
 
+## 0.18.0 (28-12-2026)
+- **100 piezas nuevas en el simulador: ahora son 257**, con su modelo 3D y su foto en 2D. Compuertas y chips lógicos, el 555, transistores, reguladores, fusibles, una fuente de laboratorio, parada de emergencia, válvula, actuador, la pantalla Nokia 5110 y sensores de color, gestos, gas, pH, pulso, presión y movimiento, con las bibliotecas de siempre.
+- **Los condensadores y el 555 funcionan en el tiempo:** se cargan, se descargan y hacen parpadear un LED sin programa.
+- **GPS, huella, Bluetooth serie, radios nRF24 y LoRa, SIM800L, RS-485, CAN, microSD, sonido e infrarrojo ya conversan con tu programa.** En la ficha de cada pieza ves lo que manda y le contestas. Son simulados: no usan nada de tu equipo.
+- **Multímetro y osciloscopio**, en «Medir»: voltaje, corriente, resistencia, continuidad y la señal de los pines.
+- **Wi-Fi simulado:** conexión, mensajes MQTT, páginas de prueba, la hora y la página web que sirve tu placa.
+- **Internet de verdad, solo si lo prendes tú.** El programa puede pedir páginas y usar servidores MQTT. Viene apagado, se apaga solo al abrir otro proyecto, te muestra a dónde se conectó y no deja entrar a tu red de casa. 🧪 Si un servidor no contesta, cuéntanos cuál.
+- **Agrega bibliotecas de Arduino o MicroPython con su .zip**, y ArduinoJson ya viene incluida. No todas funcionan: si a una le falta algo, te dice qué y en qué línea.
+- `asyncio` en MicroPython, y UDP y `WiFi.onEvent` en Arduino.
+- **El simulador también está en la web, sin instalar nada y en el celular:** https://curi6054.github.io/panelglint/. Lo que armes ahí lo abres en esta app.
+
 ## 0.17.1 (26-12-2026)
 - **«Guardar como proyecto» se lleva también tu programa.** Lo que probaste en el simulador queda listo para mandarlo a la placa, en MicroPython, Arduino o Python. Antes aparecía el programa de ejemplo y había que copiarlo a mano.
 - En 3D, al soltar un control deslizante ya no se devuelve a cero.
