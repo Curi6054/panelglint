@@ -1,0 +1,1 @@
+var e=new URL(`micropython-DhsRbHN1.wasm`,import.meta.url).href;export{e as default};
